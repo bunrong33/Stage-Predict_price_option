@@ -1,0 +1,58 @@
+.twofa-wrapper {
+  display: flex;
+  min-height: 100vh;
+  background-color: #f5f5f5;
+}
+
+.twofa-left {
+  width: 50%;
+  padding: 60px;
+  background-color: #f0f0f0;
+}
+
+.twofa-left h1 {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #1a237e;
+}
+
+.twofa-right {
+  width: 80%;
+  margin: 20rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  /* background: white; */
+}
+
+.twofa-form {
+  width: 350px;
+  text-align: center;
+}
+
+.qr-code {
+  margin: 20px 0;
+  width: 200px;
+  height: 200px;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+}
+
+button {
+  width: 100%;
+  background-color: #ccc;
+  padding: 10px;
+  border: none;
+  color: #444;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.error {
+  color: red;
+  margin-top: 10px;
+}

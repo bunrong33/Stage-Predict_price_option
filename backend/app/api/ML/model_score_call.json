@@ -1,0 +1,37 @@
+[
+    {
+        "Model":"SVR",
+        "Train MSE":1856.9148214557,
+        "Test MSE":2441.5943351544,
+        "Train R_squared":0.8979822103,
+        "Test R_squared":0.8779216296
+    },
+    {
+        "Model":"Random Forest",
+        "Train MSE":937.1611311052,
+        "Test MSE":2249.9875920289,
+        "Train R_squared":0.9485129279,
+        "Test R_squared":0.8875018611
+    },
+    {
+        "Model":"Decision Tree",
+        "Train MSE":2019.3389665786,
+        "Test MSE":2967.5412755615,
+        "Train R_squared":0.8890587249,
+        "Test R_squared":0.8516245726
+    },
+    {
+        "Model":"Gradient Boosting",
+        "Train MSE":968.0149704655,
+        "Test MSE":2357.821251205,
+        "Train R_squared":0.9468178365,
+        "Test R_squared":0.8821102376
+    },
+    {
+        "Model":"XGBoost",
+        "Train MSE":949.9401800716,
+        "Test MSE":2196.7732569875,
+        "Train R_squared":0.9478108546,
+        "Test R_squared":0.8901625485
+    }
+]

@@ -1,0 +1,14 @@
+!pip install pyotp qrcode[pil] python-dotenv 
+!pip install bcrypt       
+!pip install fastapi uvicorn sqlalchemy psycopg2-binary
+!pip install python-jose[cryptography]
+!pip install passlib[bcrypt]
+!pip install python-multipart   
+!pip install starlette
+!pip install pydantic
+!pip install fastapi-security
+!pip install fastapi-utils
+!pip install fastapi-pagination
+!pip install fastapi-jwt-auth
+!pip install fastapi-2fa
+!pip install fastapi-2fa-auth
